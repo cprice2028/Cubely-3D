@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111310">
+  <meta name="description" content="Get help with Cubely 3D, the cube timer and training app for iPhone.">
+  <title>Support — Cubely 3D</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111310;
+      --panel: #191c18;
+      --text: #f1f2ec;
+      --muted: #a5aa9f;
+      --line: #30352e;
+      --accent: #b9f36a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 50% -15%, #28331e 0, var(--bg) 48rem);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(100% - 2rem, 720px); margin: 0 auto; padding: 4.5rem 0 3rem; }
+    header { margin-bottom: 2.5rem; }
+    .brand { display: flex; align-items: center; gap: .8rem; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .cube { display: grid; grid-template-columns: repeat(2, 9px); gap: 3px; transform: rotate(-8deg); }
+    .cube i { width: 9px; height: 9px; border-radius: 2px; background: var(--accent); }
+    h1 { margin: 1.5rem 0 .4rem; font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1.05; letter-spacing: -.055em; }
+    .intro { max-width: 540px; margin: .8rem 0 0; color: var(--muted); font-size: 1.08rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.7rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .65rem 1rem; border: 1px solid var(--line); border-radius: 10px; color: var(--text); text-decoration: none; font-weight: 650; transition: border-color .15s, transform .15s; }
+    .button:hover { border-color: var(--accent); transform: translateY(-1px); }
+        section { margin-top: 2.6rem; }
+    h2 { margin: 0 0 .9rem; font-size: 1.15rem; letter-spacing: -.01em; }
+    .card { padding: 1.2rem 1.35rem; border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--panel), transparent 8%); }
+    .card + .card { margin-top: .75rem; }
+    .card h3 { margin: 0 0 .35rem; font-size: 1rem; }
+    .card p { margin: 0; color: var(--muted); }
+    a { color: var(--accent); }
+    footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .87rem; }
+    @media (max-width: 480px) { main { padding-top: 3rem; } .actions { flex-direction: column; align-items: stretch; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand" aria-label="Cubely 3D"><span class="cube" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Cubely 3D</div>
+      <h1>How can we help?</h1>
+      <p class="intro">Questions, feedback, or a bug to report? Find help for Cubely 3D here.</p>
+      <div class="actions">
+        <a class="button" href="https://buymeacoffee.com/charlieprice">Support Cubely</a>
+      </div>
+    </header>
+
+    <section aria-labelledby="help-title">
+      <h2 id="help-title">Quick help</h2>
+      <article class="card">
+        <h3>Syncing solves between devices</h3>
+        <p>Open Settings in Cubely 3D and check <strong>iCloud, import &amp; export</strong>. iCloud must be enabled on your device and signed in with the same Apple Account on each device.</p>
+      </article>
+      <article class="card">
+        <h3>Importing solve history</h3>
+        <p>Go to Settings → iCloud, import &amp; export. Cubely supports csTimer exports and CSV files with a <code>Time</code> column.</p>
+      </article>
+    </section>
+
+    <footer>
+      Cubely 3D is an independent cube timer and training app. For purchase or restore issues, include the purchase type and describe the issue; never share payment details or passwords.
+    </footer>
+  </main>
+</body>
+</html>
